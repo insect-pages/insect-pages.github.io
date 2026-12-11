@@ -5,12 +5,14 @@
   margin: 0px 7px 0px 7px;
 }
 dfn {font-style: normal; font-weight: bold;}
+.w0 {width: auto;}
 .w1 {width: 1125px;}
 .w2 {width: 1080px;}
 .w3 {width: 340px;}
 .w4 {width: 300px;}
 .w5 {width: 725px;}
 .w6 {width: 900px;}
+.w7 {width: 800px;}
 
 /* Top nav in main section */
 nav.gn {font-size: 0.9rem;}
@@ -101,4 +103,7 @@ dd::after {
 }
 .side-image img {
   margin-bottom: 8px;
+}
+.footnotes > li {
+  margin-bottom: 15px;
 }
