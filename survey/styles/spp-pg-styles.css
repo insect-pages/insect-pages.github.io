@@ -40,6 +40,14 @@ abbr {text-decoration: none;}
 .spp-special .subgal-cont:last-of-type hr {
   display: none;
 }
+.subgal-intro h3::before {
+  content: "\25B6";
+  margin-left: 7px;
+  margin-right: 7px;
+  /*font-size: 1.1rem;*/
+  color: rgb(180, 180, 180);
+  font-size: 0.8rem;
+}
 #stump-table { /* pages/stem-stumps.html */
   width: 100%;
   border-collapse: collapse;
