@@ -91,6 +91,23 @@ nav.gn ul li + li::before {
 }
 */
 
+nav.gn ul {
+  margin-left: 0px;
+  padding-left: 0px;
+  list-style-type: none;
+  display: flex;
+}
+
+nav.gn ul li + li::before {
+  content: "\25B6";
+  margin-left: 10px;
+  margin-right: 10px;
+  /*font-size: 1.1rem;*/
+  color: rgb(180, 180, 180);
+  font-size: 0.8rem;
+}
+.rarr {display: none;}
+
 /* Headings */
 h1 {
   margin-bottom: 0px;
